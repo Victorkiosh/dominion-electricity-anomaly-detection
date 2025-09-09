@@ -78,4 +78,10 @@ It explains findings for decision-makers in simple, clear terms.
 ## 📌 Takeaways
 - Electricity demand is highly seasonal but anomalies reveal **hidden stress points**.  
 - Monitoring these anomalies can support **better grid planning** and **resilience strategies**.  
-- The approach can be adapted for **other utilities and regions**.  
+- The approach can be adapted for **other utilities and regions**.
+
+  ---
+
+## Author
+Victor Kioko Mutua | kiokovictor78@gmail.com | ![LinkedIn](www.linkedin.com/in/mutuavictor)
+
